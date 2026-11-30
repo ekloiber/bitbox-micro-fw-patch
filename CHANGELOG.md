@@ -5,6 +5,15 @@ something you would notice: what the module does differently once it is
 flashed, what the patcher does differently to your files, or what changed in
 the guide you are reading. None of them covers how any of it is built.
 
+## 2.3.4-gs15 / x18 / c18 (fork, --slice-loop) — November 2026
+
+- New: the reverb's **Size** is a modulation target. Push the right arrow on
+  its row on the FX screen. Size = the row + source x Amount, within
+  25-160 %; with Amount +100 %, +5 V adds the whole range (135 points) and
+  -5 V takes it away. Changes glide as before, so fast CV is smoothed and
+  moving Size bends the tail's pitch.
+- Not yet tried on a module.
+
 ## 2.3.4-gs14 / x17 / c17 (fork, --slice-loop) — November 2026
 
 - New: **Size** on the FX screen, after Decay: 25-160 % of the reverb's
