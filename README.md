@@ -95,6 +95,13 @@ buffers grow by 16 KB to make room for 160 %. Size is a modulation target
 (right arrow on its row): Size = the row + source x Amount, within 25-160 %;
 with Amount +100 %, +5 V adds the whole range. The glide smooths fast CV.
 
+**Delay Beat Sync on a CV** (same builds): the delay's **Beat Sync** row is a
+modulation target (right arrow on it, on the FX screen). While a source is high
+(value x Amount at 0.5 or more: 2.5 V at Amount +100 %) it flips the row: with
+the row OFF a gate turns sync on, with the row ON it turns sync off, for
+free-time throws from a synced delay. The delay re-times the moment it flips,
+as it does when you change the row by hand.
+
 **Sends on a CV** (same builds): Delay Send and Reverb Send (stock's FX1 and
 FX2 Send, renamed; presets still save them as `fx1send` and `fx2send`) get
 their own rows on each pad's Main page, after Pan (Sample, Granular,
@@ -127,8 +134,8 @@ The builds:
 | Flag | What you get | Splash | Fingerprint begins | Tested |
 |---|---|---|---|---|
 | `--gate-only` | Stock 2.3.4 plus the three rows, nothing else. The rows follow SD Mode on Settings page 2. | `2.3.4-gr3` | `e187b8dc` | Yes, on a module |
-| `--gate-only --slice-loop` | Stock 2.3.4 plus the three Gate rows, the Slicer controls, Sustain and send targets, the Delay/Reverb Send rows and the reverb's Size (a modulation target too). | `2.3.4-gs15` | `c6c8fa89` | Up to gs10; gs11-15 not yet |
-| `--gate-only --slice-loop --comp-menu` | All of the above plus the compressor rows under Compressor, the limiter rows and the reworked compressor. | `2.3.4-x18` | `d3c52838` | Not yet |
+| `--gate-only --slice-loop` | Stock 2.3.4 plus the three Gate rows, the Slicer controls, Sustain and send targets, the Delay/Reverb Send rows, the reverb's Size (a modulation target too) and Beat Sync on a CV. | `2.3.4-gs16` | `fbbd8ab1` | Up to gs10; gs11-16 not yet |
+| `--gate-only --slice-loop --comp-menu` | All of the above plus the compressor rows under Compressor, the limiter rows and the reworked compressor. | `2.3.4-x19` | `629b9023` | Not yet |
 | `--gate-rec` | The original project's full 2.3.10 patch plus the three rows, after Theme on page 3. | `2.3.10-gr3` | `804ba422` | Not yet |
 | `--comp-menu` | Stock 2.3.4 plus the compressor and limiter rows under Compressor, and the reworked compressor. | `2.3.4-cm4` | `8f4762fe` | Not yet |
 | `--gate-only --comp-menu` | Stock 2.3.4 plus the gate rows and the compressor rows. | `2.3.4-gc4` | `5cb444ca` | Not yet |

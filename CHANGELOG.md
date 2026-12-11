@@ -5,6 +5,14 @@ something you would notice: what the module does differently once it is
 flashed, what the patcher does differently to your files, or what changed in
 the guide you are reading. None of them covers how any of it is built.
 
+## 2.3.4-gs16 / x19 / c19 (fork, --slice-loop) — November 2026
+
+- New: the delay's **Beat Sync** is a modulation target, in flip mode. While
+  a source is at 2.5 V or more (value x Amount at 0.5), Beat Sync is the
+  opposite of its row: OFF becomes synced, ON becomes free time. The delay
+  re-times at the next block, using stock's own re-timing.
+- Not yet tried on a module.
+
 ## 2.3.4-gs15 / x18 / c18 (fork, --slice-loop) — November 2026
 
 - New: the reverb's **Size** is a modulation target. Push the right arrow on

@@ -1051,9 +1051,10 @@ USAGE = f"""
                        a CV (EXT 1-8), and Sustain as a modulation target on
                        Sample and Clip/Slicer pads, Loop Hold, and the
                        Delay/Reverb Sends on the Main page and as targets
-                       and the reverb's Size on the FX screen
-                       (2.3.4-s15; with --gate-only, 2.3.4-gs15; with
-                       --comp-menu as well, 2.3.4-c18, or 2.3.4-x18 with
+                       the reverb's Size on the FX screen, and the delay's
+                       Beat Sync flipped by a CV
+                       (2.3.4-s16; with --gate-only, 2.3.4-gs16; with
+                       --comp-menu as well, 2.3.4-c19, or 2.3.4-x19 with
                        all three)
     --comp-menu        stock 2.3.4 with the stock compressor's Threshold,
                        Ratio, Attack, Release and Gain on the Settings
@@ -1273,6 +1274,8 @@ FROZEN = {
         {'nblock': 0, '$t': 484, 'nblock_orig': 2, '$d': 504, 'nblock_c': 26, 'nmidi': 52, 'nmidi_c': 76, 'nmidi_next': 100, 'ncomp': 104, 'ncomp_c': 136, 'ncomp_e': 132, 'ncomp_call': 154, 'nclip_rate': 178, 'nclip_rate_c': 200, 'nclip_cc': 236, 'nclip_cc_go': 248, 'nclip_cc_out': 296, 'nclip_cc_c': 274, 'njread': 300, 'njread_c': 380, 'nclip_beats': 408, 'nclip_beats_c': 430, 'nfinal': 456, 'nfinal_p': 458, 'nfinal_c': 480, '_sN': 0}),
     "hookGR": ("2de91f5083b0039840f2a1110ff2fc120ff2d413092400940ff2fc14019400000000039840f2a3110ff2f8120ff2b813092400940ff2f814019400000000039840f2a5110ff2f4120ff29c13092400940ff2f41401940000000003b0bde81f50000000002de90f50009840f2a111002200000000009840f2a311002200000000009840f2a511002200000000bde80f500000000040f2a11c624517d040f2a31c624513d040f2a51c62450fd00000000040f2a11c624509d040f2a31c624505d040f2a51c624501d00000000010b51446082b05d9414811460022000000000023002140f2a110844209d0042140f2a310844204d0082140f2a5108442ffd0dff8e0c040f20000c4f2417040ea03004cf8010010bd00f02ef818b9b8f1130f00000000012803d1682000f005f8672000f002f80000000010b514a900220a604a608a60ca600a614a612d220a70099a4a60886045f28820c0f2010030440000000010bd00f007f818b9b8f1130f0000000000000000dff868c01a4944f24173dcf80000b3eb104f09d1c0b20138072805d851f82000404501d167207047dcf80400b3eb104f09d1c0b20138072805d851f82000404501d168207047dcf80800b3eb104f09d1c0b20138072805d851f82000404501d1012070470020704780bc0124e0c3062444df022400000000000000000000000000000000000000000000000000000000000000000000000047617465205265633a0000bf67617465726563696e0000bf4761746520436c723a0000bf67617465636c72696e0000bf47617465204c6f6f703a0000676174656c6f6f70696e00004f464600494e20310000bf00494e20320000bf00494e20330000bf00494e20340000bf00494e20350000bf00494e20360000bf00494e20370000bf00494e20380000bf00",
         {'greg': 0, 'glabel0': 524, 'gvalues': 488, 'gxml0': 536, 'greg_call0': 30, 'glabel1': 548, 'gxml1': 560, 'greg_call1': 58, 'glabel2': 572, 'gxml2': 584, 'greg_call2': 86, 'greg_next': 96, 'gstore': 100, 'gstore_call0': 112, 'gstore_call1': 124, 'gstore_call2': 136, 'gstore_next': 144, 'gpost': 148, 'gmine': 204, 'gpost_next': 172, 'gedit': 176, 'gedit_next': 200, 'gm_store': 224, 'gm_set': 218, 'gm_put': 254, 'gon': 276, 'gmatch': 372, 'gon_act': 290, 'gon_back': 286, 'gon_one': 302, 'gsend': 310, 'gon_done': 306, 'gsend_push': 348, 'goff': 354, 'goff_eat': 368, 'goff_back': 364, 'gm_0': 382, 'gm_1': 412, 'gm_2': 442, 'gm_3': 472, 'gv0': 596, 'gv1': 600, 'gv2': 608, 'gv3': 616, 'gv4': 624, 'gv5': 632, 'gv6': 640, 'gv7': 648, 'gv8': 656, '_sGR': 0}),
+    "hookDS": ("172a04d030b5a2f10e0400000000022b0cd870b50d461e46012100f070f820b100ebc6018d6081ed030a70bd70472de91750149c002c18bf01242846012100f05ef820b1446000f023f884ea00042346bde81750002b000000002de917502846002100f04cf868b1044600f011f86168484095f81d12884204d085f81d02012185f81e12bde8175095f81d32000000002ded027b0022816869b1d1ed017a90ed037a67ee877ab6ee007af4eec77af1ee10faa8bf0122016969b1d1ed017a90ed057a67ee877ab6ee007af4eec77af1ee10faa8bf0122816969b1d1ed017a90ed077a67ee877ab6ee007af4eec77af1ee10faa8bf01221046bdec027b704730b504460d46dff864c0dcf80000184b98420ad0ccf8003000230cf104000cf1440140f8043b8842fbd1002000230ceb401104310a68a24216d012b9002b08bf0b4601300228f2d1002075b1002b08bf0cf104031c6094f81d1259600021996019619961184600e0084630bd000000bd062431595344",
+        {'ds_att': 0, 'dsa_mine': 14, 'ds_att_back': 10, 'dsa_ret': 44, 'ds_find': 254, 'dsa_out': 42, 'ds_case': 46, 'dsc_raw': 78, 'ds_cv': 144, 'ds_case_back': 86, 'ds_blk': 90, 'dsb_out': 132, 'ds_blk_back': 140, 'dsv_0': 182, 'dsv_1': 214, 'dsv_2': 246, 'dsf_scan': 296, 'dsf_zero': 288, 'dsf_loop': 300, 'dsf_hit': 358, 'dsf_next': 320, 'dsf_out': 360, '_sDS': 0}),
     "hookRS": ("2de91f5083b0039840f2b11108220ff2ec3340f2fa04009440f2406401940ff2e43402940000000003b0bde81f500000000031b5044600000000204640f2b11140f2e8320000000031bd40f2b11c634505d0472b01d000000000000000000e9a2046012100f00cf840b1fa2ab8bffa2240f240639a42c8bf1a4642600000000030b504460d46dff868c3dcf80000d94b98420bd0ccf80030002300200cf104000cf1840140f8043b8842fbd1002000230ceb40110431d1f800e0a64518d0bef1000f02d1002b08bf0b4601300428efd1002075b1002b08bf0cf104031c6040f2e83159600021996019619961184600e0084630bdffb5054620460021fff7c0ff40f2e83600283ad046688168026911438269114333d02ded040b00ee106ab8eec00a9fedb51a816839b1d1ed010ad0ed031a60eea10aa0ee810a016939b1d1ed010ad0ed051a60eea10aa0ee810a816939b1d1ed010ad0ed071a60eea10aa0ee810abdeec00a10ee106abdec040bfa2eb8bffa2640f240618e42c8bf0e4640f2e83740f28e0101fb06f1b1fbf7f1ea8c8b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb0002ea8440f26b0101fb06f1b1fbf7f16a8e8b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb00026a8640f27b1101fb06f1b1fbf7f1ea8f8b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb0002ea8740f2151101fb06f1b1fbf7f1b5f84a208b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb0002a5f84a2040f2a02101fb06f1b1fbf7f1b5f856208b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb0002a5f8562040f28c3101fb06f1b1fbf7f1b5f86a208b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb0002a5f86a2040f2087101fb06f1b1fbf7f1b5f87e208b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb0002a5f87e2040f6602101fb06f1b1fbf7f1b5f88a208b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb0002a5f88a2041f2651101fb06f1b1fbf7f1b5f892208b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb0002a5f8922041f2790101fb06f1b1fbf7f1b5f89a208b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb0002a5f89a2040f6886101fb06f1b1fbf7f1b5f8a2208b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb0002a5f8a22040f65b4101fb06f1b1fbf7f1b5f8aa208b1a0bd004d4980908bf0120024405e05b42980908bf0120a2eb0002a5f8aa20bde8ff400000000040f2b11c624504d010b4a2f1140400000000022b0cd870b50d461e460121fff750fe20b100ebc6018d6081ed030a70bd704740bc0624315a535200c0a84453697a653a0000bf72657673697a6500",
         {'rs_reg': 0, 'rs_label': 1020, 'rs_xml': 1028, 'rs_reg_call': 36, 'rs_reg_next': 46, 'rs_store': 50, 'rs_st_call0': 54, 'rs_st_call1': 68, 'rs_set': 74, 'rs_mine': 94, 'rs_set_47': 90, 'rs_set_no': 86, 'rs_find': 128, 'rs_set_done': 124, 'rsf_scan': 172, 'rsf_zero': 164, 'rsf_loop': 176, 'rsf_hit': 240, 'rsf_next': 202, 'rsf_out': 242, 'rs_kern': 244, 'rsk_go': 382, 'rs_span': 1016, 'rsk_t0': 314, 'rsk_t1': 334, 'rsk_t2': 354, 'rsk_0': 428, 'rsk_d0': 416, 'rsk_1': 472, 'rsk_d1': 460, 'rsk_2': 516, 'rsk_d2': 504, 'rsk_3': 562, 'rsk_d3': 550, 'rsk_4': 610, 'rsk_d4': 598, 'rsk_5': 658, 'rsk_d5': 646, 'rsk_6': 706, 'rsk_d6': 694, 'rsk_7': 754, 'rsk_d7': 742, 'rsk_8': 802, 'rsk_d8': 790, 'rsk_9': 850, 'rsk_d9': 838, 'rsk_10': 898, 'rsk_d10': 886, 'rsk_11': 946, 'rsk_d11': 934, 'rs_kern_go': 954, 'rs_att': 958, 'rsa_mine': 976, 'rs_att_back': 972, 'rsa_ret': 1006, 'rsa_out': 1004, '_sRS': 0}),
     "hookCX": ("2de91f5083b0039840f2ad1104220ff2a83340f20004009440f2010401940ff2a434029400000000039840f2af110e220ff29c3340f20004009442f2107401940ff29c3402940000000003b0bde81f50000000002de90f50009840f2ad1140f2010200000000009840f2af1141f64c5200000000bde80f500000000040f2ad1c62450fd040f2af1c62450bd00000000040f2ad1c624505d040f2af1c624501d00000000030b500f014f840f2ad1c624504d11d1e18bf0125656030bd0a2bb8bf0a23182503fb05f50523b5fbf3f5a56030bdb44c256840b4b34eb54205d00125656048f6a045a560266040bc70472de9f04f2ded108b85b006460f4603685b6daa4a934240f04481c18b3846000000008046000000000446002302930393404602a903aa00000000ddf80880ddf80c90336a9f4a934207d0326200237362f3624ff07e53b362336306f5856393ed008ad3ed018a93ed029ab7ee000ac8fe808ac0ee288a70ee688ab2ee001ad6f84834083300ee903af8eee00ac1ee209ad6f84c34083300ee903af8eee00a81ee20aa10b4fff79effd4f804b0a36810bc083300ee903af8eee00ac1ee20aa96f880a6baf1000f18bf4ff0000b06f1240393ec04ba00230dee103a0dee903ab8f1000f00f0b580b9f1000f00f0b180002c40f3ae800825082cb8bf2546002300ee103a404649462a46f0ec010ab1ec011af0eee00ab0eec11a80fe200a80fe010a013af1d1cdfe80da00f0bef830ee480a20ee280a002300ee903a80fe200ab4eecb0af1ee10faccbff0ee690af0ee4a0a30ee4b0aa0ee20ba39ee4b0a00f0a6f830ee6bea00ee905af8eee00a8eee20eaf0ee6beaf0ee40ba00230fee103a404649462a467eee8eea90ed002a22ee2e2aa0ec012ad1ed002a62eeae2ae1ec012ab0eec22af0eee22a8ffe02fa8ffe22fa013ae7d18dfe0fdabbf1000f42d0b0ee4f0a00f071f8dfed3f0a30ee200a002300ee903a80fe200ab4eecc0af1ee10fa02ddb0ee40ca03e030ee4c0aa0ee2acab1ee4c0a00f05af8b4eeec0af1ee10fab8bff0ee40ca30ee6cea00ee905af8eee00a8eee20eaf0ee6ceaf0ee40ca404649462a467eee8eea90ed002a22ee2e2aa0ec012ad1ed002a62eeae2ae1ec012a013aefd108eb850809eb8509641b4ee706f1240383ec04ba96f878353bb1b0ee6d0a00f021f806f2744000f021f8b0ee4d0a00f019f806f27440baf1000f18bf06f27c5000f014f8b06820b103683946db68984700e0012005b0bdec108bbde8f08f98470146b9e6000000000000000000000000000000bc0624314c584365200a0832504d43cdcccc3d4c696d697465723a0000bf00636c696d697465720000bf004c696d2052656c656173653a0000bf00636c72656c656173650000bf",
@@ -10487,7 +10490,7 @@ def apply_gate_rec(d, only=False):
 #     VFP register is touched), restarts it; otherwise the slice ends as stock.
 #   - Not touched: Clip pads, and Slicer with PlayThru (whose Loop Mode loops
 #     the whole file). The Amount box is ignored: the threshold is on the CV.
-SL_VERSION_TAG = "s15"               # appended to the minimal build's version
+SL_VERSION_TAG = "s16"               # appended to the minimal build's version
 SL_LIST = 0x080c86f8                 # modulation targets, u16 ids
 SL_LIST_USED = 36
 SL_LIST_CAP = 49
@@ -12527,7 +12530,7 @@ CX_LREL_DEFAULT = 36000                  # 750 ms at 48 kHz: stock's
 CX_STATE_MAGIC = 0x434d5032              # "CMP2", at the object's +0x20
 CX_REG_SITE = 0x0806abbc                 # the registration bl SL and GR chain on
 CX_DSP_FN, CX_DSP_HEAD = 0x080b9b04, "0368644a5b6d9342"
-CX_VERSION_TAG = "18"                    # 2.3.4-x18 (all three), 2.3.4-c18 (slice + comp)
+CX_VERSION_TAG = "19"                    # 2.3.4-x19 (all three), 2.3.4-c19 (slice + comp)
 CX_GUARDS = (
     (CX_DSP_FN, CX_DSP_HEAD, "the compressor's process: ldr r3, [r0]; ldr r2, =; ldr r3, [r3, #0x54]; cmp"),
     (0x080b9c98, "6520 0a08".replace(" ", ""), "... its default bus getter, 0x080a2065"),
@@ -13303,6 +13306,220 @@ def apply_rev_size(d):
     return org, syms
 
 
+# --- DS: the delay's Beat Sync on a CV, flipping -----------------------------
+# The delay (node vtable 0x080de084) keeps Beat Sync in a byte at +0x21d. Its
+# setter (id 0x17, 0x080a7e12) stores it and re-times at once; after each
+# block's events it re-times again whenever +0x21e is set (0x080a7a8c on:
+# synced via 0x080a7714, free via 0x080a7678), clearing +0x21e. Its attach
+# (0x080a737c) takes Cutoff, Time, Musical Time and Feedback, and drops 0x17.
+#
+# DS adds Beat Sync (0x17) to the modulation targets and catches it in the
+# attach: up to three {source, amount} per delay, with the row's own setting
+# beside them. A source is "high" while value x Amount is 0.5 or more (2.5 V
+# at +100 %). Any source high flips the row: Beat Sync = setting XOR high.
+# Each block, after the events, DS puts that into +0x21d and sets +0x21e when
+# it changed, so stock's own end-of-block code re-times the delay. The setter
+# keeps the row's value and applies the flip at once too.
+DS_ID = 0x17                             # Beat Sync: registered and stored by stock
+DS_RAM = 0x2406bd00                      # magic, then 2 x {delay, setting, 3 x {source, amount}}
+DS_MAGIC = 0x44535931                    # "DSY1"
+DS_SLOTS, DS_ENTRY = 2, 32
+DS_ATT = 0x080a737c                      # the delay's attach (vtable 0x080de084 +0x40)
+DS_CASE = 0x080a7e12                     # its setter's Beat Sync case
+DS_BLOCK = 0x080a7a8c                    # after the events: ldrb.w r3, [r5, #0x21d]
+DS_GUARDS = (
+    (DS_ATT, "30b5a2f10e0483b00546", "the delay's attach: push {r4, r5, lr}; sub.w r4, r2, #0xe"),
+    (0x080de0c4, "7d730a08", "... at the delay vtable's +0x40"),
+    (DS_CASE, "0e9b002b14bf01230023", "its setter, Beat Sync: ldr r3, [sp, #0x38]; cmp; ite"),
+    (0x080a791c, "137e0a08", "... the setter's table: 0x17 -> 0x080a7e12"),
+    (0x080a78b8, "bdf83430472b00f2", "... the id at [sp, #0x34]"),
+    (DS_BLOCK, "95f81d32002b00f0e980", "after the events: ldrb.w r3, [r5, #0x21d]; cmp; beq.w"),
+    (0x080a7a96, "d5f84c31012b00f2fe8095f81e32", "... synced: re-time while +0x21e is set"),
+    (0x080a7c68, "d5f88831012b04d895f81e32002b3ff418af05f5b270", "... free: the same"),
+)
+DS_FIX = (
+    ("ds_att_back", DS_ATT + 6, False),
+    ("ds_case_back", DS_CASE + 4, False),
+    ("ds_blk_back", DS_BLOCK + 4, False),
+)
+DS_SITES = ((DS_ATT, "ds_att"), (DS_CASE, "ds_case"), (DS_BLOCK, "ds_blk"))
+
+
+def build_delay_sync_hook():
+    """DS: Beat Sync flipped by a CV."""
+    tests = "".join(f"""
+    ldr     r1, [r0, #{8 + 8 * k}]
+    cbz     r1, dsv_{k}
+    vldr    s15, [r1, #4]
+    vldr    s14, [r0, #{12 + 8 * k}]
+    vmul.f32 s15, s15, s14
+    vmov.f32 s14, #0.5
+    vcmpe.f32 s15, s14
+    vmrs    APSR_nzcv, fpscr
+    it      ge
+    movge   r2, #1
+dsv_{k}:""" for k in range(3))
+    src = f"""
+.syntax unified
+.thumb
+.section .text
+.global _sDS
+.thumb_func
+_sDS:
+ds_att:                             /* the delay's attach (r0 this, r1 source, r2 id, r3 slot, s0 amount) */
+    cmp     r2, #0x{DS_ID:x}
+    beq     dsa_mine
+    push    {{r4, r5, lr}}          /* the instructions this replaced */
+    sub.w   r4, r2, #0xe
+ds_att_back:
+    .short  0, 0
+dsa_mine:
+    cmp     r3, #2
+    bhi     dsa_ret
+    push    {{r4, r5, r6, lr}}
+    mov     r5, r1
+    mov     r6, r3
+    movs    r1, #1
+    bl      ds_find
+    cbz     r0, dsa_out
+    add.w   r1, r0, r6, lsl #3
+    str     r5, [r1, #8]
+    vstr    s0, [r1, #12]
+dsa_out:
+    pop     {{r4, r5, r6, pc}}
+dsa_ret:
+    bx      lr
+
+ds_case:                            /* the setter's Beat Sync case: r5 = the delay */
+    push    {{r0, r1, r2, r4, r12, lr}}
+    ldr     r4, [sp, #{0x38 + 24}]  /* its value */
+    cmp     r4, #0
+    it      ne
+    movne   r4, #1
+    mov     r0, r5
+    movs    r1, #1
+    bl      ds_find
+    cbz     r0, dsc_raw
+    str     r4, [r0, #4]            /* the row's setting */
+    bl      ds_cv
+    eor     r4, r4, r0              /* flipped while a CV is high */
+dsc_raw:
+    mov     r3, r4
+    pop     {{r0, r1, r2, r4, r12, lr}}
+    cmp     r3, #0
+ds_case_back:
+    .short  0, 0                    /* b.w the ite that follows */
+
+ds_blk:                             /* after a block's events: r5 = the delay */
+    push    {{r0, r1, r2, r4, r12, lr}}
+    mov     r0, r5
+    movs    r1, #0
+    bl      ds_find
+    cbz     r0, dsb_out
+    mov     r4, r0
+    bl      ds_cv
+    ldr     r1, [r4, #4]
+    eors    r0, r1                  /* setting XOR high */
+    ldrb.w  r1, [r5, #0x21d]
+    cmp     r0, r1
+    beq     dsb_out
+    strb.w  r0, [r5, #0x21d]
+    movs    r1, #1
+    strb.w  r1, [r5, #0x21e]        /* stock re-times below */
+dsb_out:
+    pop     {{r0, r1, r2, r4, r12, lr}}
+    ldrb.w  r3, [r5, #0x21d]        /* the instruction this replaced */
+ds_blk_back:
+    .short  0, 0
+
+ds_cv:                              /* r0 record -> r0 = 1 while a source is high. Uses r1, r2 */
+    vpush   {{d7}}
+    movs    r2, #0{tests}
+    mov     r0, r2
+    vpop    {{d7}}
+    bx      lr
+
+ds_find:                            /* r0 delay, r1 = 1 to add -> r0 record or 0. Uses r1-r3, r12 */
+    push    {{r4, r5, lr}}
+    mov     r4, r0
+    mov     r5, r1
+    ldr     r12, =0x{DS_RAM:08x}
+    ldr     r0, [r12]
+    ldr     r3, =0x{DS_MAGIC:08x}
+    cmp     r0, r3
+    beq     dsf_scan
+    str     r3, [r12]
+    movs    r3, #0
+    add.w   r0, r12, #4
+    add.w   r1, r12, #{4 + DS_ENTRY * DS_SLOTS}
+dsf_zero:
+    str     r3, [r0], #4
+    cmp     r0, r1
+    bne     dsf_zero
+dsf_scan:
+    movs    r0, #0
+    movs    r3, #0
+dsf_loop:
+    add.w   r1, r12, r0, lsl #5
+    adds    r1, #4
+    ldr     r2, [r1]
+    cmp     r2, r4
+    beq     dsf_hit
+    cbnz    r2, dsf_next
+    cmp     r3, #0
+    it      eq
+    moveq   r3, r1
+dsf_next:
+    adds    r0, #1
+    cmp     r0, #{DS_SLOTS}
+    bne     dsf_loop
+    movs    r0, #0
+    cbz     r5, dsf_out
+    cmp     r3, #0
+    it      eq
+    addeq   r3, r12, #4             /* full: take the first (a delay since gone) */
+    str     r4, [r3]
+    ldrb.w  r1, [r4, #0x21d]        /* the row's setting so far */
+    str     r1, [r3, #4]
+    movs    r1, #0
+    str     r1, [r3, #8]
+    str     r1, [r3, #16]
+    str     r1, [r3, #24]
+    mov     r0, r3
+    b       dsf_out
+dsf_hit:
+    mov     r0, r1
+dsf_out:
+    pop     {{r4, r5, pc}}
+    .ltorg
+    .balign 4
+"""
+    return assemble("hookDS", src)
+
+
+def apply_delay_sync(d):
+    """Guard DS's facts, add Beat Sync to the targets, append DS, hook it in."""
+    for va, raw, what in DS_GUARDS:
+        _guard(d, va, raw, what)
+    lst = list(struct.unpack_from(f"<{SL_LIST_CAP}H", d, SL_LIST - BASE))
+    if DS_ID in lst or lst.count(0) < 2:     # a zero must still end it
+        refuse("The modulation target list has no room for Beat Sync.")
+    lst[lst.index(0)] = DS_ID
+    struct.pack_into(f"<{SL_LIST_CAP}H", d, SL_LIST - BASE, *lst)
+    org = BASE + len(d)
+    code, syms = build_delay_sync_hook()
+    code = bytearray(code)
+    for sym, target, call in DS_FIX:
+        off = syms[sym]
+        assert code[off:off + 4] == b"\0\0\0\0", sym
+        code[off:off + 4] = enc_b_bl(org + off, target, call)
+    assert _append(d, code) == org
+    for site, entry in DS_SITES:
+        d[site - BASE:site - BASE + 4] = enc_b_bl(site, org + syms[entry], False)
+    vprint(f"DS Beat Sync on a CV at {org:#010x}, ram {DS_RAM:#x}")
+    return org, syms
+
+
 def patch_ram_ranges():
     """Every byte of RAM any hook in this file writes: (what, lo, hi)."""
     return [
@@ -13338,6 +13555,7 @@ def patch_ram_ranges():
         ("SL send sources (minimal builds only)", SL_FX_RAM, SL_FX_RAM + SL_FX_BYTES),
         ("CM limiter settings (minimal builds only)", CX_RAM, CX_RAM + 12),
         ("SL reverb size (minimal builds only)", RS_RAM, RS_RAM + 4 + RS_ENTRY * RS_SLOTS),
+        ("SL delay sync (minimal builds only)", DS_RAM, DS_RAM + 4 + DS_ENTRY * DS_SLOTS),
     ]
 
 
@@ -13585,6 +13803,7 @@ def main():
         if slice_loop:
             apply_slice_loop(d)
             apply_rev_size(d)
+            apply_delay_sync(d)
             print(f"     ok   {'Slicer, Sustain targets':<28} Slicer pads (FORK)")
         if comp_menu:
             apply_comp_menu(d)
