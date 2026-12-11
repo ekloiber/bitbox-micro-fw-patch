@@ -5,7 +5,7 @@ something you would notice: what the module does differently once it is
 flashed, what the patcher does differently to your files, or what changed in
 the guide you are reading. None of them covers how any of it is built.
 
-## 2.3.4-gs16 / x19 / c19 (fork, --slice-loop) — November 2026
+## 2.3.4-gs16 / x19 / c19 (fork, --slice-loop) — December 2026
 
 - New: the delay's **Beat Sync** is a modulation target, in flip mode. While
   a source is at 2.5 V or more (value x Amount at 0.5), Beat Sync is the
